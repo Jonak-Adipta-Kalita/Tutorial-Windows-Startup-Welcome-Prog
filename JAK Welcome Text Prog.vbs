@@ -1,0 +1,40 @@
+Set wshshell = Wscript.CreateObject("Wscript.Shell") 
+Wshshell.run "Notepad" 
+wscript.sleep 100
+wshshell.sendkeys "W"
+wscript.sleep 100
+wshshell.sendkeys "e"
+wscript.sleep 100
+wshshell.sendkeys "l"
+wscript.sleep 100
+wshshell.sendkeys "c"
+wscript.sleep 100
+wshshell.sendkeys "o"
+wscript.sleep 100
+wshshell.sendkeys "m"
+wscript.sleep 100
+wshshell.sendkeys "e"
+wscript.sleep 100
+wshshell.sendkeys " "
+wscript.sleep 100
+wshshell.sendkeys "S"
+wscript.sleep 100
+wshshell.sendkeys "i"
+wscript.sleep 100
+wshshell.sendkeys "r"
+wscript.sleep 100
+wshshell.sendkeys " "
+wscript.sleep 100
+wshshell.sendkeys "J"
+wscript.sleep 100
+wshshell.sendkeys "o"
+wscript.sleep 100
+wshshell.sendkeys "n"
+wscript.sleep 100
+wshshell.sendkeys "a"
+wscript.sleep 100
+wshshell.sendkeys "k"
+wscript.sleep 100
+wshshell.sendkeys "!"
+wscript.sleep 100
+wshshell.sendkeys "!"
